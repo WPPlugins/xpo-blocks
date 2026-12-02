@@ -43,7 +43,6 @@ Have a question, feature request, or feedback?
 * [Visit Support Forum](https://wordpress.org/support/plugin/xpo-blocks/)
 
 
-
 == Installation ==
 
 = From WordPress Dashboard =
@@ -109,7 +108,6 @@ This plugin incorporates the following third-party resources and open-source lib
 * **QRCode** - (c) Ryan Day, released under the MIT License ([https://github.com/soldair/node-qrcode](https://github.com/soldair/node-qrcode)).
 * **SVG Icons** - Feather / Lucide / WordPress Dashicons, released under MIT / GPLv2+ License.
 * **Cover Image** - Custom designed asset, released under GPLv3 or later.
-
 
 == Changelog ==
 
