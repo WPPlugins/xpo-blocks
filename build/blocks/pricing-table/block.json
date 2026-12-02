@@ -1,0 +1,213 @@
+{
+  "apiVersion": 3,
+  "name": "xpo-blocks/pricing-table",
+  "version": "1.0.0",
+  "title": "Pricing Table",
+  "description": "Showcase your subscription plans or products with a stunning pricing grid.",
+  "category": "xpo-blocks",
+  "keywords": [
+    "xpo-blocks",
+    "pricing",
+    "price list",
+    "table",
+    "grid"
+  ],
+  "textdomain": "xpo-blocks",
+  "attributes": {
+    "selectedTemplate": {
+      "type": "string",
+      "default": ""
+    },
+    "pricingTables": {
+      "type": "array",
+      "default": []
+    },
+    "align": {
+      "type": "string",
+      "default": "wide"
+    },
+    "columns": {
+      "type": "number"
+    },
+    "gap": {
+      "type": "number"
+    },
+    "containerWidth": {
+      "type": "string",
+      "default": ""
+    },
+    "badgeTypo": {
+      "type": "object",
+      "default": {}
+    },
+    "badgeColor": {
+      "type": "string",
+      "default": ""
+    },
+    "badgeBgColor": {
+      "type": "string",
+      "default": ""
+    },
+    "badgeRadius": {
+      "type": "object"
+    },
+    "featuredCardBorder": {
+      "type": "object"
+    },
+    "featuredCardBg": {
+      "type": "object"
+    },
+    "featuredCardBoxShadow": {
+      "type": "object"
+    },
+    "featuredCardBorderRadius": {
+      "type": "object"
+    },
+    "featuredCardTitleTypo": {
+      "type": "object"
+    },
+    "featuredCardTitleColor": {
+      "type": "string"
+    },
+    "featuredCardDescTypo": {
+      "type": "object"
+    },
+    "featuredCardDescColor": {
+      "type": "string"
+    },
+    "featuredPriceColor": {
+      "type": "string"
+    },
+    "featuredPriceTypo": {
+      "type": "object"
+    },
+    "featuredPeriodTypo": {
+      "type": "object"
+    },
+    "featuredButtonBg": {
+      "type": "string"
+    },
+    "featuredButtonHoverBg": {
+      "type": "string"
+    },
+    "featuredButtonColor": {
+      "type": "string"
+    },
+    "featuredButtonHoverColor": {
+      "type": "string"
+    },
+    "featuredButtonBorder": {
+      "type": "object"
+    },
+    "featuredButtonRadius": {
+      "type": "object"
+    },
+    "featuredButtonTypo": {
+      "type": "object"
+    },
+    "featuredDividerColor": {
+      "type": "string"
+    },
+    "featuredFeaturesTitleColor": {
+      "type": "string"
+    },
+    "featuredFeaturesTitleTypo": {
+      "type": "object"
+    },
+    "featuredFeatureIconSize": {
+      "type": "number",
+      "default": 21
+    },
+    "featuredFeatureTextColor": {
+      "type": "string"
+    },
+    "featuredFeatureTextTypo": {
+      "type": "object"
+    },
+    "cardBg": {
+      "type": "object"
+    },
+    "cardBorder": {
+      "type": "object"
+    },
+    "cardBoxShadow": {
+      "type": "object"
+    },
+    "cardBorderRadius": {
+      "type": "object"
+    },
+    "cardTitleTypo": {
+      "type": "object"
+    },
+    "cardTitleColor": {
+      "type": "string"
+    },
+    "cardDescTypo": {
+      "type": "object"
+    },
+    "cardDescColor": {
+      "type": "string"
+    },
+    "priceColor": {
+      "type": "string"
+    },
+    "priceTypo": {
+      "type": "object"
+    },
+    "periodTypo": {
+      "type": "object"
+    },
+    "buttonBg": {
+      "type": "string"
+    },
+    "buttonHoverBg": {
+      "type": "string"
+    },
+    "buttonRadius": {
+      "type": "object"
+    },
+    "buttonTypo": {
+      "type": "object"
+    },
+    "buttonColor": {
+      "type": "string"
+    },
+    "buttonHoverColor": {
+      "type": "string"
+    },
+    "buttonBorder": {
+      "type": "object"
+    },
+    "dividerColor": {
+      "type": "string"
+    },
+    "featuresTitleColor": {
+      "type": "string"
+    },
+    "featuresTitleTypo": {
+      "type": "object"
+    },
+    "featureIconSize": {
+      "type": "number",
+      "default": 21
+    },
+    "featureTextColor": {
+      "type": "string"
+    },
+    "featureTextTypo": {
+      "type": "object"
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ]
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-view.css",
+  "viewScript": "file:./view.js",
+  "render": "file:./render.php"
+}

@@ -1,0 +1,125 @@
+{
+  "apiVersion": 3,
+  "name": "xpo-blocks/before-after",
+  "version": "1.0.0",
+  "title": "Before/After",
+  "description": "Interactive image comparison slider with CSS-based masking and hardware-accelerated transitions.",
+  "category": "xpo-blocks",
+  "keywords": [
+    "before after",
+    "image comparison",
+    "slider",
+    "photo compare",
+    "comparison"
+  ],
+  "textdomain": "xpo-blocks",
+  "attributes": {
+    "selectedTemplate": {
+      "type": "string",
+      "default": ""
+    },
+    "beforeImage": {
+      "type": "object",
+      "properties": {
+        "url": {
+          "type": "string"
+        },
+        "alt": {
+          "type": "string"
+        }
+      },
+      "default": null
+    },
+    "afterImage": {
+      "type": "object",
+      "properties": {
+        "url": {
+          "type": "string"
+        },
+        "alt": {
+          "type": "string"
+        }
+      },
+      "default": null
+    },
+    "showLabels": {
+      "type": "boolean",
+      "default": true
+    },
+    "beforeLabel": {
+      "type": "string",
+      "default": ""
+    },
+    "afterLabel": {
+      "type": "string",
+      "default": ""
+    },
+    "dividerIcon": {
+      "type": "string",
+      "default": ""
+    },
+    "customDividerIcon": {
+      "type": "string",
+      "default": ""
+    },
+    "dividerIconSize": {
+      "type": "number"
+    },
+    "labelColor": {
+      "type": "string",
+      "default": ""
+    },
+    "labelBg": {
+      "type": "object",
+      "default": {}
+    },
+    "labelTypography": {
+      "type": "object"
+    },
+    "labelBorderRadius": {
+      "type": "object",
+      "default": {}
+    },
+    "wrapperBorderRadius": {
+      "type": "object",
+      "default": {}
+    },
+    "dividerStyle": {
+      "type": "string",
+      "default": ""
+    },
+    "dividerColor": {
+      "type": "string",
+      "default": ""
+    },
+    "handleColor": {
+      "type": "string",
+      "default": ""
+    },
+    "handleIconColor": {
+      "type": "string",
+      "default": ""
+    },
+    "containerWidth": {
+      "type": "object",
+      "default": {}
+    },
+    "containerHeight": {
+      "type": "object",
+      "default": {}
+    }
+  },
+  "supports": {
+    "html": false,
+    "anchor": true,
+    "align": [
+      "wide",
+      "full"
+    ]
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "viewScript": "file:./view.js",
+  "style": "file:./style-view.css",
+  "render": "file:./render.php"
+}

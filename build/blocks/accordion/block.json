@@ -1,0 +1,151 @@
+{
+  "apiVersion": 3,
+  "name": "xpo-blocks/accordion",
+  "version": "1.0.0",
+  "title": "FAQ Accordion",
+  "description": "High-performance responsive FAQ accordion with smooth animations and customizable themes.",
+  "category": "xpo-blocks",
+  "keywords": [
+    "faq",
+    "accordion",
+    "toggle",
+    "collapse"
+  ],
+  "textdomain": "xpo-blocks",
+  "attributes": {
+    "align": {
+      "type": "string",
+      "default": ""
+    },
+    "selectedTemplate": {
+      "type": "string",
+      "default": ""
+    },
+    "subtitle": {
+      "type": "string",
+      "default": ""
+    },
+    "title": {
+      "type": "string",
+      "default": ""
+    },
+    "description": {
+      "type": "string",
+      "default": ""
+    },
+    "faqsData": {
+      "type": "array",
+      "default": [
+        {
+          "question": "",
+          "answer": ""
+        },
+        {
+          "question": "",
+          "answer": ""
+        },
+        {
+          "question": "",
+          "answer": ""
+        },
+        {
+          "question": "",
+          "answer": ""
+        }
+      ]
+    },
+    "showHeader": {
+      "type": "boolean",
+      "default": false
+    },
+    "allowMultiple": {
+      "type": "boolean",
+      "default": false
+    },
+    "iconPosition": {
+      "type": "string",
+      "default": ""
+    },
+    "iconType": {
+      "type": "string",
+      "default": ""
+    },
+    "iconSize": {
+      "type": "number"
+    },
+    "iconColor": {
+      "type": "string",
+      "default": ""
+    },
+    "subtitleColor": {
+      "type": "string",
+      "default": ""
+    },
+    "subtitleTypography": {
+      "type": "object",
+      "default": {}
+    },
+    "titleColor": {
+      "type": "string",
+      "default": "#0f172a"
+    },
+    "titleTypography": {
+      "type": "object",
+      "default": {}
+    },
+    "descriptionColor": {
+      "type": "string",
+      "default": "#64748b"
+    },
+    "descriptionTypography": {
+      "type": "object",
+      "default": {}
+    },
+    "questionBg": {
+      "type": "object",
+      "default": {}
+    },
+    "questionBorder": {
+      "type": "object",
+      "default": {}
+    },
+    "questionBorderRadius": {
+      "type": "object",
+      "default": {
+        "top": "6px",
+        "right": "6px",
+        "bottom": "6px",
+        "left": "6px"
+      }
+    },
+    "questionTypography": {
+      "type": "object",
+      "default": {}
+    },
+    "answerTypography": {
+      "type": "object",
+      "default": {}
+    },
+    "questionColor": {
+      "type": "string",
+      "default": ""
+    },
+    "answerColor": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "supports": {
+    "html": false,
+    "anchor": true,
+    "align": [
+      "wide",
+      "full"
+    ]
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "viewScript": "file:./view.js",
+  "style": "file:./style-view.css",
+  "render": "file:./render.php"
+}
